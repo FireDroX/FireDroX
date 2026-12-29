@@ -105,16 +105,16 @@
       "tags": ["React", "Node.js", "Express", "MySQL"]
     },
     {
-      "slug": "urls",
-      "title": "**URL**s",
-      "repo": "FireDroX/urls",
-      "description": "Raccourcisseur d'URL et partage de fichiers, sous un seul compte.",
+      "slug": "nidfolio",
+      "title": "Nid**folio**",
+      "repo": "FireDroX/nidfolio",
+      "description": "SaaS de portfolios pour étudiants, avec projets web **jouables**.",
       "features": [
-        "Redirections `/r/` avec stats",
-        "Partage `/d/` et dépôt `/u/` via S3",
-        "Tags, dossiers, audit, Turnstile"
+        "Modèles au choix, contenu conservé",
+        "Import GitHub, projets en `.zip`",
+        "Projets isolés en sandbox"
       ],
-      "tags": ["NestJS", "React", "TypeScript", "MySQL", "RustFS"]
+      "tags": ["NestJS", "React", "TypeScript", "MariaDB", "RustFS"]
     }
   ],
 
